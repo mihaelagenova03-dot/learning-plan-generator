@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learning Plan Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Learning Plan Generator</h1>
+            <p>Transform any article into a comprehensive learning experience</p>
+        </div>
+
+        <div class="main-card">
+            <div class="url-input-section">
+                <h2>📚 Generate Learning Content</h2>
+                <div class="input-group">
+                    <input type="url" class="url-input" id="articleUrl" 
+                           placeholder="Enter article URL (e.g., https://example.com/article)">
+                    <button class="generate-btn" id="generateBtn" onclick="generateLearningPlan()">
+                        Generate Plan
+                    </button>
+                </div>
+                
+                <div class="demo-section">
+                    <p style="color: rgba(255,255,255,0.8); margin-bottom: 15px;">
+                        Try it out with a sample article:
+                    </p>
+                    <button class="demo-btn" onclick="runDemo()">
+                        🧠 Generate Demo Learning Plan
+                    </button>
+                </div>
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Analyzing article and generating your personalized learning plan...</p>
+            </div>
+
+            <div class="results" id="results"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
